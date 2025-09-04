@@ -1,0 +1,360 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+.contaion{
+    width: 100%;
+    height: 500vh;
+}
+.contaion>nav{
+    box-shadow: 10px 10px 10px rgba(54, 51, 51, 0.667);
+    width: 100% ;
+    height: 60px;
+    background-color: cornflowerblue;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    z-index: 100;
+}
+
+.contaion>nav> .title{
+    width: 30%;
+}
+.contaion>nav> .title>h1{
+    font-size: 30px;
+    color: aliceblue;
+}
+
+.contaion>nav> .menu>ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    gap: 100px;
+}
+.contaion>nav>.menu>ul>li> a{
+    font-size: 30px;
+    position: relative;
+    color: aliceblue;
+    text-decoration: none;
+    padding: 10px 30px;
+    transition: all 0.4s ease-in-out;
+
+}
+.contaion>nav>.menu>ul>li> a::after{
+    content: " ";
+    position: absolute;
+    width: 0px;
+    height: 5px;
+    left: 0px;
+    bottom: -2px;
+    background-color: blue;
+    transition: all 0.5s ease-in-out;
+}
+.contaion>nav>.menu>ul>li> a:hover{
+    color: blueviolet;
+}
+.contaion>nav>.menu>ul>li> a:hover::after{
+    width: 100%;
+}
+
+.contaion>.home{
+    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://i.pinimg.com/originals/49/cd/d8/49cdd838e8c6d7fe5e2dd55deead5567.gif);
+}
+.contaion>.home>h1{
+    color: white;
+}
+.contaion>.home>h2{
+    font-size: 150px;
+    color: white;
+
+}
+.contaion>.home>p{
+    color: white;
+}
+.contaion>.home>.my{
+    margin-top: 40px;
+    width: 200px;
+    height: 50px;
+    background-color: antiquewhite;
+    border-radius: 30px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 1s ease-in-out;
+}
+.contaion>.home>.my>a{
+    font-size: 30px;
+    color: rgb(0, 130, 244);
+    text-decoration: none;
+}
+.contaion>.home>.my:hover{
+   transform: scale(1.1);
+   background-color: aqua;
+   border: none;
+}
+
+.contaion>.About{
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://i.redd.it/bpxxqqvps4h91.gif);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.contaion>.About>h1{
+    margin-top: 100px;
+    font-size: 50px;
+    color: white;
+
+}
+.contaion>.About>.img{
+    display: flex;
+    padding-top: 30px;
+    gap: 30px;
+}
+.contaion>.About>.img>.box{
+    width: 800px;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contaion>.About>.img>.box>img{
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px black;
+} 
+.contaion>.About>.img>.box1{
+    width: 1000px;
+    height: 700px;
+    
+}
+.contaion>.About>.img>.box1>h1{
+    font-size: 45px;
+    color: white;
+
+}
+.contaion>.About>.img>.box1>p{
+    font-size: 29px;
+    color: white;
+}
+.contaion>.About>.img>.box1>.button>button{
+    padding: 20px 60px;
+    background-color: aqua;
+    border-radius: 20px;
+    border: 2px solid black;
+    margin: 5px;
+    font-size: 15px;
+    color: rgb(226, 33, 33);
+    transition: all 1s ease-in-out;
+}
+.contaion>.About>.img>.box1>.button>button:hover{
+    transform: scale(1.1);
+    background-color: azure;
+    color: black;
+}
+.contaion>.portfolio{
+    width: 100%;
+    height: 150vh;
+    background-color: rgb(0, 26, 255);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+.contaion>.portfolio>h1{
+    margin-top: 100px;
+    font-size: 50px;
+
+}
+.contaion>.portfolio>.list_card{
+    width: 80%;
+    height: 500px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.contaion>.portfolio>.list_card>.card{
+    width: 25%;
+    height: 500px;
+    background-color: cadetblue;
+    border-radius: 30px;
+    transition: all 0.8s ease-in-out;
+}
+.contaion>.portfolio>.list_card>.card:hover{
+     transform: translatey(-20px);
+     box-shadow: 10px 10px 10px rgb(33, 33, 33);
+}
+.contaion>.portfolio>.list_card>.card:hover>img{
+    filter: opacity(0.5)drop-shadow(0 0 0 rgb(159, 74, 74));
+}
+
+.contaion>.portfolio>.list_card>.card>.list_button{
+    padding-top: 20px ;
+    display: flex;
+    justify-content: space-evenly;
+}
+.contaion>.portfolio>.list_card>.card>.list_button>button{
+    width: 80px;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+}
+.contaion>.portfolio>.list_card>.card>.list_button>button:hover{
+    transform: scale(1.1);
+    background-color: aqua;
+    color: white;
+    border: none;
+}
+.contaion>.contct{
+    width: 100%;
+    height: 170vh;
+    background-color: rgb(6, 159, 182);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.contaion>.contct>h1{
+    margin-top: 100px;
+    font-size: 50px;
+
+}
+.contaion>.contct>p{
+    font-size: 25px;
+}
+.contaion>.contct>.text{
+    display: flex;
+    padding-top: 50px;
+    gap: 50px;
+}
+.contaion>.contct>.text>.text_1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contaion>.contct>.text>.text_1>span{
+    font-size: 25px;
+    margin-left: 15px;
+}
+.contaion>.contct>.text>.text_1>input{
+    width: 500px;
+    height: 100px;
+    border-radius: 25px;
+    background-color: rgba(156, 142, 125, 0.11);
+    display: flex;
+    padding-left: 25px;
+    font-size: 25px;
+}
+
+.contaion>.contct>.text>.text_2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contaion>.contct>.text>.text_2>span{
+    font-size: 25px;
+    margin-left: 15px;
+}
+.contaion>.contct>.text>.text_2>input{
+    width: 500px;
+    height: 100px;
+    border-radius: 25px;
+    background-color: rgba(156, 142, 125, 0.11);
+    display: flex;
+    padding-left: 25px;
+    font-size: 25px;
+}
+.contaion>.contct>.text_sej{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contaion>.contct>.text_sej>span{
+    font-size: 25px;
+    margin-left: 15px;
+}
+.contaion>.contct>.text_sej>input{
+    width: 1050px;
+    height: 100px;
+    border-radius: 25px;
+    background-color: rgba(156, 142, 125, 0.11);
+    display: flex;
+    padding-left: 25px;
+    font-size: 25px;
+}
+
+.contaion>.contct>.text_Messger{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contaion>.contct>.text_Messger>span{
+    font-size: 25px;
+    margin-left: 15px;
+}
+.contaion>.contct>.messger>button{
+    width: 1050px;
+    height: 100px;
+    border-radius: 25px;
+    background-color: rgba(20, 110, 206, 0.893);
+    font-size: 25px;
+    transition: all 0.7s ease-in-out;
+}
+.contaion>.contct>.messger>button:hover{
+    transform: translatey(-20px);
+    box-shadow: 10px 10px 10px rgb(54, 114, 227);
+}
+
+.contaion>.contct>nav{
+    width: 100%;
+    height: 150px;
+    background-color: rgb(0, 105, 165);
+    display: flex;
+    margin-top: 150px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.contaion>.contct>nav>.end{
+    width: 30%;
+}
+.contaion>.contct>nav>ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    gap: 20px;
+}
+.contaion>.contct>nav>ul>li{
+    padding: 5px 5px;
+    position: relative;
+    text-decoration: none;
+    transition: all 0.4 ease-in-out;
+}
+.contaion>.contct>nav>ul>li::after{
+    content: " ";
+    position: absolute;
+    width: 0px;
+    height: 2px;
+    left: 0px;
+    bottom: -2px;
+    background-color: blue;
+    transition: all 0.5s ease-in-out;
+}
+.contaion>.contct>nav>ul>li:hover::after{
+    width: 100%;
+}
